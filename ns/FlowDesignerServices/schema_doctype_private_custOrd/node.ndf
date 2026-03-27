@@ -7,6 +7,12 @@
     <value name="node_nsName">FlowDesignerServices:schema_doctype_private_custOrd</value>
     <value name="node_pkg">FlowDesignerServices</value>
     <value name="is_public">false</value>
+    <value name="displayName"></value>
+    <value name="favorite"></value>
+    <value name="tags"></value>
+    <value name="since"></value>
+    <value name="deprecated"></value>
+    <value name="is_visible">true</value>
     <value name="contentType">3</value>
     <record name="attributes" javaclass="com.wm.util.Values">
       <list name="table">
