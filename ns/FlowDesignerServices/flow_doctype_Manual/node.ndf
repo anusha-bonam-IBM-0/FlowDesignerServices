@@ -119,5 +119,5 @@
   <value name="modifiable">true</value>
   <value name="is_public">false</value>
   <value name="deprecated">Yes</value>
-  <value name="is_visible">false</value>
+  <value name="is_visible">true</value>
 </Values>
