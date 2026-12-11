@@ -303,7 +303,7 @@
   <null name="originURI"/>
   <value name="modifiable">true</value>
   <value name="is_public">false</value>
-  <value name="is_visible">false</value>
+  <value name="is_visible">true</value>
   <record name="$REFERENCE_DATA$" javaclass="com.wm.util.Values">
     <value name="name">referenceData_LangCodes</value>
     <value name="packageName">FlowDesignerServices</value>
